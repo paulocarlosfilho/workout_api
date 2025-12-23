@@ -1,0 +1,255 @@
+Using pip 25.0.1 from /home/paulo/.pyenv/versions/3.12.12/lib/python3.12/site-packages/pip (python 3.12)
+Collecting greenlet==2.0.2
+  Using cached greenlet-2.0.2.tar.gz (164 kB)
+  Installing build dependencies: started
+  Running command pip subprocess to install build dependencies
+  Using pip 25.0.1 from /home/paulo/.pyenv/versions/3.12.12/lib/python3.12/site-packages/pip (python 3.12)
+  Collecting setuptools>=40.8.0
+    Obtaining dependency information for setuptools>=40.8.0 from https://files.pythonhosted.org/packages/a3/dc/17031897dae0efacfea57dfd3a82fdd2a2aeb58e0ff71b77b87e44edc772/setuptools-80.9.0-py3-none-any.whl.metadata
+    Using cached setuptools-80.9.0-py3-none-any.whl.metadata (6.6 kB)
+  Using cached setuptools-80.9.0-py3-none-any.whl (1.2 MB)
+  Installing collected packages: setuptools
+  Successfully installed setuptools-80.9.0
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Running command Getting requirements to build wheel
+  /tmp/pip-build-env-shakham2/overlay/lib/python3.12/site-packages/setuptools/dist.py:759: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+  !!
+
+          ********************************************************************************
+          Please consider removing the following classifiers in favor of a SPDX license expression:
+
+          License :: OSI Approved :: MIT License
+
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+
+  !!
+    self._finalize_license_expression()
+  running egg_info
+  writing src/greenlet.egg-info/PKG-INFO
+  writing dependency_links to src/greenlet.egg-info/dependency_links.txt
+  writing requirements to src/greenlet.egg-info/requires.txt
+  writing top-level names to src/greenlet.egg-info/top_level.txt
+  reading manifest file 'src/greenlet.egg-info/SOURCES.txt'
+  reading manifest template 'MANIFEST.in'
+  warning: no previously-included files found matching 'benchmarks/*.json'
+  no previously-included directories found matching 'docs/_build'
+  warning: no files found matching '*.py' under directory 'appveyor'
+  warning: no previously-included files matching '*.pyc' found anywhere in distribution
+  warning: no previously-included files matching '*.pyd' found anywhere in distribution
+  warning: no previously-included files matching '*.so' found anywhere in distribution
+  warning: no previously-included files matching '.coverage' found anywhere in distribution
+  adding license file 'LICENSE'
+  adding license file 'LICENSE.PSF'
+  adding license file 'AUTHORS'
+  writing manifest file 'src/greenlet.egg-info/SOURCES.txt'
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Running command Preparing metadata (pyproject.toml)
+  /tmp/pip-build-env-shakham2/overlay/lib/python3.12/site-packages/setuptools/dist.py:759: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+  !!
+
+          ********************************************************************************
+          Please consider removing the following classifiers in favor of a SPDX license expression:
+
+          License :: OSI Approved :: MIT License
+
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+
+  !!
+    self._finalize_license_expression()
+  running dist_info
+  creating /tmp/pip-modern-metadata-v762gzcf/greenlet.egg-info
+  writing /tmp/pip-modern-metadata-v762gzcf/greenlet.egg-info/PKG-INFO
+  writing dependency_links to /tmp/pip-modern-metadata-v762gzcf/greenlet.egg-info/dependency_links.txt
+  writing requirements to /tmp/pip-modern-metadata-v762gzcf/greenlet.egg-info/requires.txt
+  writing top-level names to /tmp/pip-modern-metadata-v762gzcf/greenlet.egg-info/top_level.txt
+  writing manifest file '/tmp/pip-modern-metadata-v762gzcf/greenlet.egg-info/SOURCES.txt'
+  reading manifest file '/tmp/pip-modern-metadata-v762gzcf/greenlet.egg-info/SOURCES.txt'
+  reading manifest template 'MANIFEST.in'
+  warning: no previously-included files found matching 'benchmarks/*.json'
+  no previously-included directories found matching 'docs/_build'
+  warning: no files found matching '*.py' under directory 'appveyor'
+  warning: no previously-included files matching '*.pyc' found anywhere in distribution
+  warning: no previously-included files matching '*.pyd' found anywhere in distribution
+  warning: no previously-included files matching '*.so' found anywhere in distribution
+  warning: no previously-included files matching '.coverage' found anywhere in distribution
+  adding license file 'LICENSE'
+  adding license file 'LICENSE.PSF'
+  adding license file 'AUTHORS'
+  writing manifest file '/tmp/pip-modern-metadata-v762gzcf/greenlet.egg-info/SOURCES.txt'
+  creating '/tmp/pip-modern-metadata-v762gzcf/greenlet-2.0.2.dist-info'
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: greenlet
+  Building wheel for greenlet (pyproject.toml): started
+  Running command Building wheel for greenlet (pyproject.toml)
+  /tmp/pip-build-env-shakham2/overlay/lib/python3.12/site-packages/setuptools/dist.py:759: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+  !!
+
+          ********************************************************************************
+          Please consider removing the following classifiers in favor of a SPDX license expression:
+
+          License :: OSI Approved :: MIT License
+
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+
+  !!
+    self._finalize_license_expression()
+  running bdist_wheel
+  running build
+  running build_py
+  creating build/lib.linux-x86_64-cpython-312/greenlet
+  copying src/greenlet/__init__.py -> build/lib.linux-x86_64-cpython-312/greenlet
+  creating build/lib.linux-x86_64-cpython-312/greenlet/tests
+  copying src/greenlet/tests/test_gc.py -> build/lib.linux-x86_64-cpython-312/greenlet/tests
+  copying src/greenlet/tests/test_generator.py -> build/lib.linux-x86_64-cpython-312/greenlet/tests
+  copying src/greenlet/tests/test_contextvars.py -> build/lib.linux-x86_64-cpython-312/greenlet/tests
+  copying src/greenlet/tests/__init__.py -> build/lib.linux-x86_64-cpython-312/greenlet/tests
+  copying src/greenlet/tests/leakcheck.py -> build/lib.linux-x86_64-cpython-312/greenlet/tests
+  copying src/greenlet/tests/test_leaks.py -> build/lib.linux-x86_64-cpython-312/greenlet/tests
+  copying src/greenlet/tests/test_generator_nested.py -> build/lib.linux-x86_64-cpython-312/greenlet/tests
+  copying src/greenlet/tests/test_extension_interface.py -> build/lib.linux-x86_64-cpython-312/greenlet/tests
+  copying src/greenlet/tests/test_version.py -> build/lib.linux-x86_64-cpython-312/greenlet/tests
+  copying src/greenlet/tests/test_greenlet.py -> build/lib.linux-x86_64-cpython-312/greenlet/tests
+  copying src/greenlet/tests/test_stack_saved.py -> build/lib.linux-x86_64-cpython-312/greenlet/tests
+  copying src/greenlet/tests/test_throw.py -> build/lib.linux-x86_64-cpython-312/greenlet/tests
+  copying src/greenlet/tests/test_cpp.py -> build/lib.linux-x86_64-cpython-312/greenlet/tests
+  copying src/greenlet/tests/test_greenlet_trash.py -> build/lib.linux-x86_64-cpython-312/greenlet/tests
+  copying src/greenlet/tests/test_weakref.py -> build/lib.linux-x86_64-cpython-312/greenlet/tests
+  copying src/greenlet/tests/test_tracing.py -> build/lib.linux-x86_64-cpython-312/greenlet/tests
+  creating build/lib.linux-x86_64-cpython-312/greenlet/platform
+  copying src/greenlet/platform/__init__.py -> build/lib.linux-x86_64-cpython-312/greenlet/platform
+  running egg_info
+  writing src/greenlet.egg-info/PKG-INFO
+  writing dependency_links to src/greenlet.egg-info/dependency_links.txt
+  writing requirements to src/greenlet.egg-info/requires.txt
+  writing top-level names to src/greenlet.egg-info/top_level.txt
+  reading manifest file 'src/greenlet.egg-info/SOURCES.txt'
+  reading manifest template 'MANIFEST.in'
+  warning: no previously-included files found matching 'benchmarks/*.json'
+  no previously-included directories found matching 'docs/_build'
+  warning: no files found matching '*.py' under directory 'appveyor'
+  warning: no previously-included files matching '*.pyc' found anywhere in distribution
+  warning: no previously-included files matching '*.pyd' found anywhere in distribution
+  warning: no previously-included files matching '*.so' found anywhere in distribution
+  warning: no previously-included files matching '.coverage' found anywhere in distribution
+  adding license file 'LICENSE'
+  adding license file 'LICENSE.PSF'
+  adding license file 'AUTHORS'
+  writing manifest file 'src/greenlet.egg-info/SOURCES.txt'
+  copying src/greenlet/greenlet.cpp -> build/lib.linux-x86_64-cpython-312/greenlet
+  copying src/greenlet/greenlet.h -> build/lib.linux-x86_64-cpython-312/greenlet
+  copying src/greenlet/greenlet_allocator.hpp -> build/lib.linux-x86_64-cpython-312/greenlet
+  copying src/greenlet/greenlet_compiler_compat.hpp -> build/lib.linux-x86_64-cpython-312/greenlet
+  copying src/greenlet/greenlet_cpython_compat.hpp -> build/lib.linux-x86_64-cpython-312/greenlet
+  copying src/greenlet/greenlet_exceptions.hpp -> build/lib.linux-x86_64-cpython-312/greenlet
+  copying src/greenlet/greenlet_greenlet.hpp -> build/lib.linux-x86_64-cpython-312/greenlet
+  copying src/greenlet/greenlet_internal.hpp -> build/lib.linux-x86_64-cpython-312/greenlet
+  copying src/greenlet/greenlet_refs.hpp -> build/lib.linux-x86_64-cpython-312/greenlet
+  copying src/greenlet/greenlet_slp_switch.hpp -> build/lib.linux-x86_64-cpython-312/greenlet
+  copying src/greenlet/greenlet_thread_state.hpp -> build/lib.linux-x86_64-cpython-312/greenlet
+  copying src/greenlet/greenlet_thread_state_dict_cleanup.hpp -> build/lib.linux-x86_64-cpython-312/greenlet
+  copying src/greenlet/greenlet_thread_support.hpp -> build/lib.linux-x86_64-cpython-312/greenlet
+  copying src/greenlet/slp_platformselect.h -> build/lib.linux-x86_64-cpython-312/greenlet
+  copying src/greenlet/tests/_test_extension.c -> build/lib.linux-x86_64-cpython-312/greenlet/tests
+  copying src/greenlet/tests/_test_extension_cpp.cpp -> build/lib.linux-x86_64-cpython-312/greenlet/tests
+  copying src/greenlet/platform/setup_switch_x64_masm.cmd -> build/lib.linux-x86_64-cpython-312/greenlet/platform
+  copying src/greenlet/platform/switch_aarch64_gcc.h -> build/lib.linux-x86_64-cpython-312/greenlet/platform
+  copying src/greenlet/platform/switch_alpha_unix.h -> build/lib.linux-x86_64-cpython-312/greenlet/platform
+  copying src/greenlet/platform/switch_amd64_unix.h -> build/lib.linux-x86_64-cpython-312/greenlet/platform
+  copying src/greenlet/platform/switch_arm32_gcc.h -> build/lib.linux-x86_64-cpython-312/greenlet/platform
+  copying src/greenlet/platform/switch_arm32_ios.h -> build/lib.linux-x86_64-cpython-312/greenlet/platform
+  copying src/greenlet/platform/switch_arm64_masm.asm -> build/lib.linux-x86_64-cpython-312/greenlet/platform
+  copying src/greenlet/platform/switch_arm64_masm.obj -> build/lib.linux-x86_64-cpython-312/greenlet/platform
+  copying src/greenlet/platform/switch_arm64_msvc.h -> build/lib.linux-x86_64-cpython-312/greenlet/platform
+  copying src/greenlet/platform/switch_csky_gcc.h -> build/lib.linux-x86_64-cpython-312/greenlet/platform
+  copying src/greenlet/platform/switch_m68k_gcc.h -> build/lib.linux-x86_64-cpython-312/greenlet/platform
+  copying src/greenlet/platform/switch_mips_unix.h -> build/lib.linux-x86_64-cpython-312/greenlet/platform
+  copying src/greenlet/platform/switch_ppc64_aix.h -> build/lib.linux-x86_64-cpython-312/greenlet/platform
+  copying src/greenlet/platform/switch_ppc64_linux.h -> build/lib.linux-x86_64-cpython-312/greenlet/platform
+  copying src/greenlet/platform/switch_ppc_aix.h -> build/lib.linux-x86_64-cpython-312/greenlet/platform
+  copying src/greenlet/platform/switch_ppc_linux.h -> build/lib.linux-x86_64-cpython-312/greenlet/platform
+  copying src/greenlet/platform/switch_ppc_macosx.h -> build/lib.linux-x86_64-cpython-312/greenlet/platform
+  copying src/greenlet/platform/switch_ppc_unix.h -> build/lib.linux-x86_64-cpython-312/greenlet/platform
+  copying src/greenlet/platform/switch_riscv_unix.h -> build/lib.linux-x86_64-cpython-312/greenlet/platform
+  copying src/greenlet/platform/switch_s390_unix.h -> build/lib.linux-x86_64-cpython-312/greenlet/platform
+  copying src/greenlet/platform/switch_sparc_sun_gcc.h -> build/lib.linux-x86_64-cpython-312/greenlet/platform
+  copying src/greenlet/platform/switch_x32_unix.h -> build/lib.linux-x86_64-cpython-312/greenlet/platform
+  copying src/greenlet/platform/switch_x64_masm.asm -> build/lib.linux-x86_64-cpython-312/greenlet/platform
+  copying src/greenlet/platform/switch_x64_masm.obj -> build/lib.linux-x86_64-cpython-312/greenlet/platform
+  copying src/greenlet/platform/switch_x64_msvc.h -> build/lib.linux-x86_64-cpython-312/greenlet/platform
+  copying src/greenlet/platform/switch_x86_msvc.h -> build/lib.linux-x86_64-cpython-312/greenlet/platform
+  copying src/greenlet/platform/switch_x86_unix.h -> build/lib.linux-x86_64-cpython-312/greenlet/platform
+  running build_ext
+  building 'greenlet._greenlet' extension
+  creating build/temp.linux-x86_64-cpython-312/src/greenlet
+  g++ -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall -fPIC -I/home/paulo/.pyenv/versions/3.12.12/include/python3.12 -c src/greenlet/greenlet.cpp -o build/temp.linux-x86_64-cpython-312/src/greenlet/greenlet.o
+  In file included from src/greenlet/greenlet_internal.hpp:20,
+                   from src/greenlet/greenlet.cpp:19:
+  src/greenlet/greenlet_greenlet.hpp: In member function ‘void greenlet::PythonState::operator<<(const PyThreadState*)’:
+  src/greenlet/greenlet_greenlet.hpp:831:41: error: ‘_PyCFrame’ {aka ‘struct _PyCFrame’} has no member named ‘use_tracing’
+    831 |     this->use_tracing = tstate->cframe->use_tracing;
+        |                                         ^~~~~~~~~~~
+  src/greenlet/greenlet_greenlet.hpp:834:37: error: ‘const PyThreadState’ {aka ‘const struct _ts’} has no member named ‘recursion_limit’; did you mean ‘py_recursion_limit’?
+    834 |     this->recursion_depth = tstate->recursion_limit - tstate->recursion_remaining;
+        |                                     ^~~~~~~~~~~~~~~
+        |                                     py_recursion_limit
+  src/greenlet/greenlet_greenlet.hpp:834:63: error: ‘const PyThreadState’ {aka ‘const struct _ts’} has no member named ‘recursion_remaining’; did you mean ‘c_recursion_remaining’?
+    834 |     this->recursion_depth = tstate->recursion_limit - tstate->recursion_remaining;
+        |                                                               ^~~~~~~~~~~~~~~~~~~
+        |                                                               c_recursion_remaining
+  src/greenlet/greenlet_greenlet.hpp:848:42: error: ‘const PyThreadState’ {aka ‘const struct _ts’} has no member named ‘trash_delete_nesting’
+    848 |     this->trash_delete_nesting = tstate->trash_delete_nesting;
+        |                                          ^~~~~~~~~~~~~~~~~~~~
+  src/greenlet/greenlet_greenlet.hpp: In member function ‘void greenlet::PythonState::operator>>(PyThreadState*)’:
+  src/greenlet/greenlet_greenlet.hpp:867:21: error: ‘_PyCFrame’ {aka ‘struct _PyCFrame’} has no member named ‘use_tracing’
+    867 |     tstate->cframe->use_tracing = this->use_tracing;
+        |                     ^~~~~~~~~~~
+  src/greenlet/greenlet_greenlet.hpp:870:13: error: ‘PyThreadState’ {aka ‘struct _ts’} has no member named ‘recursion_remaining’; did you mean ‘c_recursion_remaining’?
+    870 |     tstate->recursion_remaining = tstate->recursion_limit - this->recursion_depth;
+        |             ^~~~~~~~~~~~~~~~~~~
+        |             c_recursion_remaining
+  src/greenlet/greenlet_greenlet.hpp:870:43: error: ‘PyThreadState’ {aka ‘struct _ts’} has no member named ‘recursion_limit’; did you mean ‘py_recursion_limit’?
+    870 |     tstate->recursion_remaining = tstate->recursion_limit - this->recursion_depth;
+        |                                           ^~~~~~~~~~~~~~~
+        |                                           py_recursion_limit
+  src/greenlet/greenlet_greenlet.hpp:881:13: error: ‘PyThreadState’ {aka ‘struct _ts’} has no member named ‘trash_delete_nesting’
+    881 |     tstate->trash_delete_nesting = this->trash_delete_nesting;
+        |             ^~~~~~~~~~~~~~~~~~~~
+  src/greenlet/greenlet_greenlet.hpp: In member function ‘void greenlet::PythonState::will_switch_from(PyThreadState*)’:
+  src/greenlet/greenlet_greenlet.hpp:891:48: error: ‘_PyCFrame’ {aka ‘struct _PyCFrame’} has no member named ‘use_tracing’
+    891 |     this->use_tracing = origin_tstate->cframe->use_tracing;
+        |                                                ^~~~~~~~~~~
+  src/greenlet/greenlet_greenlet.hpp: In member function ‘void greenlet::PythonState::set_initial_state(const PyThreadState*)’:
+  src/greenlet/greenlet_greenlet.hpp:899:37: error: ‘const PyThreadState’ {aka ‘const struct _ts’} has no member named ‘recursion_limit’; did you mean ‘py_recursion_limit’?
+    899 |     this->recursion_depth = tstate->recursion_limit - tstate->recursion_remaining;
+        |                                     ^~~~~~~~~~~~~~~
+        |                                     py_recursion_limit
+  src/greenlet/greenlet_greenlet.hpp:899:63: error: ‘const PyThreadState’ {aka ‘const struct _ts’} has no member named ‘recursion_remaining’; did you mean ‘c_recursion_remaining’?
+    899 |     this->recursion_depth = tstate->recursion_limit - tstate->recursion_remaining;
+        |                                                               ^~~~~~~~~~~~~~~~~~~
+        |                                                               c_recursion_remaining
+  src/greenlet/greenlet.cpp: In function ‘PyObject* mod_get_tstate_trash_delete_nesting(PyObject*)’:
+  src/greenlet/greenlet.cpp:3095:36: error: ‘PyThreadState’ {aka ‘struct _ts’} has no member named ‘trash_delete_nesting’
+   3095 |     return PyLong_FromLong(tstate->trash_delete_nesting);
+        |                                    ^~~~~~~~~~~~~~~~~~~~
+  error: command '/usr/bin/g++' failed with exit code 1
+  error: subprocess-exited-with-error
+  
+  × Building wheel for greenlet (pyproject.toml) did not run successfully.
+  │ exit code: 1
+  ╰─> See above for output.
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+  full command: /home/paulo/.pyenv/versions/3.12.12/bin/python3.12 /home/paulo/.pyenv/versions/3.12.12/lib/python3.12/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py build_wheel /tmp/tmpu7830vd6
+  cwd: /tmp/pip-install-ob8hamaq/greenlet_cb3055d6400c4c2398ae88f7db016a4e
+  Building wheel for greenlet (pyproject.toml): finished with status 'error'
+  ERROR: Failed building wheel for greenlet
+Failed to build greenlet
+
+[notice] A new release of pip is available: 25.0.1 -> 25.3
+[notice] To update, run: pip install --upgrade pip
+ERROR: Failed to build installable wheels for some pyproject.toml based projects (greenlet)

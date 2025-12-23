@@ -1,9 +1,12 @@
 from datetime import datetime
 from uuid import uuid4
-from fastapi import APIRouter, Body, HTTPException, status
+from typing import Optional
+from fastapi import APIRouter, Body, HTTPException, status, Query
+from sqlalchemy.exc import IntegrityError
 from pydantic import UUID4
+from fastapi_pagination import Page, paginate
 
-from workout_api.atleta.schemas import AtletaIn, AtletaOut, AtletaUpdate
+from workout_api.atleta.schemas import AtletaIn, AtletaOut, AtletaUpdate, AtletaSimplifiedOut
 from workout_api.atleta.models import AtletaModel
 from workout_api.categorias.models import CategoriaModel
 from workout_api.centro_treinamento.models import CentroTreinamentoModel
@@ -19,12 +22,13 @@ router = APIRouter()
     status_code=status.HTTP_201_CREATED,
     response_model=AtletaOut
 )
+
 async def post(
     db_session: DatabaseDependency, 
     atleta_in: AtletaIn = Body(...)
 ):
-    categoria_nome = atleta_in.categoria.nome
-    centro_treinamento_nome = atleta_in.centro_treinamento.nome
+    categoria_nome = atleta_in.categoria_nome
+    centro_treinamento_nome = atleta_in.centro_treinamento_nome
 
     categoria = (await db_session.execute(
         select(CategoriaModel).filter_by(nome=categoria_nome))
@@ -46,7 +50,7 @@ async def post(
             detail=f'O centro de treinamento {centro_treinamento_nome} não foi encontrado.'
         )
     try:
-        atleta_out = AtletaOut(id=uuid4(), created_at=datetime.utcnow(), **atleta_in.model_dump())
+        atleta_out = AtletaOut(id=uuid4(), created_at=datetime.utcnow(), **atleta_in.model_dump(exclude={'categoria_nome', 'centro_treinamento_nome'}))
         atleta_model = AtletaModel(**atleta_out.model_dump(exclude={'categoria', 'centro_treinamento'}))
 
         atleta_model.categoria_id = categoria.pk_id
@@ -54,10 +58,15 @@ async def post(
         
         db_session.add(atleta_model)
         await db_session.commit()
+    except IntegrityError:
+        raise HTTPException(
+            status_code=status.HTTP_303_SEE_OTHER,
+            detail=f'Já existe um atleta cadastrado com o cpf: {atleta_in.cpf}'
+        )
     except Exception:
         raise HTTPException(
-            status_code=status.HTTP_500_INTERNAL_SERVER_ERROR, 
-            detail='Ocorreu um erro ao inserir os dados no banco'
+            status_code=status.HTTP_500_INTERNAL_SERVER_ERROR,
+            detail='Ocorreu um erro ao inserir os dados no banco.'
         )
 
     return atleta_out
@@ -67,12 +76,21 @@ async def post(
     '/', 
     summary='Consultar todos os Atletas',
     status_code=status.HTTP_200_OK,
-    response_model=list[AtletaOut],
+    response_model=Page[AtletaSimplifiedOut],
 )
-async def query(db_session: DatabaseDependency) -> list[AtletaOut]:
-    atletas: list[AtletaOut] = (await db_session.execute(select(AtletaModel))).scalars().all()
-    
-    return [AtletaOut.model_validate(atleta) for atleta in atletas]
+async def query(
+    db_session: DatabaseDependency, 
+    nome: Optional[str] = Query(None), 
+    cpf: Optional[str] = Query(None)
+) -> list[AtletaOut]:
+    query_filter = select(AtletaModel)
+    if nome:
+        query_filter = query_filter.filter_by(nome=nome)
+    if cpf:
+        query_filter = query_filter.filter_by(cpf=cpf)
+
+    atletas = (await db_session.execute(query_filter)).scalars().all()
+    return paginate([AtletaSimplifiedOut.model_validate(atleta) for atleta in atletas])
 
 
 @router.get(
